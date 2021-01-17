@@ -3,3 +3,4 @@
 * [Building](Building)
 * [Debugging](Debugging)
 * [Testing](Testing)
+* [Functions](Functions)
