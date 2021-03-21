@@ -1,3 +1,9 @@
+## No locking :warning:
+
+The MCP320X ADC series does not allow reading multiple channels at the same time.  
+Is up to the user to implement any mechanism necessary to prevent concurrent reads.  
+Implementing a lock on this library would hurt performance when doing oversampling.
+
 ## Development Guidelines
 
 * Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
