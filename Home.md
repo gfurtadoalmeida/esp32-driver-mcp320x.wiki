@@ -6,8 +6,9 @@ Is up to the user to implement any mechanism necessary to prevent concurrent rea
 ## Development Guidelines
 
 * Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
-* Use fixed [fixed-width integer types](https://en.wikipedia.org/wiki/C_data_types#stdint.h)
-* The code must run on any [ESP32 module](https://www.espressif.com/en/products/modules).
+* The code must support any [ESP32 module](https://www.espressif.com/en/products/modules).
+* Use fixed [fixed-width integer types](https://en.wikipedia.org/wiki/C_data_types#stdint.h).
+* Do not hide pointers behind typedefs.
 * Create tests for every new functionality.
 
 ## Project Structure
