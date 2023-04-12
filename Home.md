@@ -17,7 +17,6 @@ Is up to the user to implement any mechanism necessary to prevent concurrent rea
 /
 |-- components
     |-- esp32_driver_mcp320x : The driver
-        | external           : External libraries
         |-- include          : Includes that can be used by dependent projects
         |-- private_include  : Includes that only the driver can use
         |-- src              : Where ".c" files resides
